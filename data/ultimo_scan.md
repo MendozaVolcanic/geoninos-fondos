@@ -1,3 +1,3 @@
-# Último escaneo — 2026-12-31
+# Último escaneo — 2027-01-01
 
 Sin novedades: ninguna convocatoria abrió ni entró en ventana estimada.
